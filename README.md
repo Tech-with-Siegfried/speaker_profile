@@ -6,7 +6,7 @@ Senior DevOps & Software Engineer @ WhizUs | CKA & CKAD | Cloud Native St. Pölt
 
 Sessionize: https://sessionize.com/siegfried-stumpfer | LinkedIn: https://www.linkedin.com/in/siegfried-stumpfer/
 
-## Talks
+## Active Talks
 
 | Date | Talk | Event | Links |
 |------|------|-------|-------|
