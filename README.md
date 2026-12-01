@@ -1,5 +1,3 @@
-# speaker_profile
-My personal Speaker Profile
 # Talks – Siegfried "Sigi" Stumpfer
 
 Senior DevOps & Software Engineer @ WhizUs · CKA & CKAD · Cloud Native St. Pölten co-organizer
