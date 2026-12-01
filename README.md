@@ -1,8 +1,8 @@
 # Talks – Siegfried "Sigi" Stumpfer
 
-Senior DevOps & Software Engineer @ WhizUs · CKA & CKAD · Cloud Native St. Pölten co-organizer
+Senior DevOps & Software Engineer @ WhizUs | CKA & CKAD | Cloud Native St. Pölten co-organizer
 
-Sessionize: https://sessionize.com/siegfried-stumpfer · LinkedIn: https://www.linkedin.com/in/siegfried-stumpfer/
+Sessionize: https://sessionize.com/siegfried-stumpfer | LinkedIn: https://www.linkedin.com/in/siegfried-stumpfer/
 
 ## Talks
 
